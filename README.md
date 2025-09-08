@@ -34,7 +34,7 @@ Action roguelike published by [HypeTrain Digital](https://www.hypetraindigital.c
 **Core:** Unity, C#  
 **Architecture & Patterns:** ScriptableObjects, Event Bus, Object Pooling, Data-Driven Design, Factory, Singleton<br>
 **Multiplayer:** FishNet, client-server architecture, sync optimization<br>
-**Gameplay & Tools:** UniRx, DOTween, Odin, Easy Save 3, FMOD, custom in-editor tools<br>
+**Gameplay & Tools:** UniRx, UniTask, DOTween, Odin, Easy Save 3, FMOD, custom in-editor tools<br>
 **LiveOps & Monetization:** Firebase (Analytics, Remote Config, A/B Testing), Unity Ads, Unity IAP, Appsflyer, Tenjin<br>
 **Production:** Git, Plastic SCM, CI/CD automation, profiling, build pipelines<br>
 **AI & Creative Tools:** ChatGPT, Claude, MidJourney, ElevenLabs, Udio, Suno<br>
