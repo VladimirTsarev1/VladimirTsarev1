@@ -16,7 +16,7 @@ I’ve worked on both indie and publisher-backed projects  from hyper-casual pro
 ## 🎯 Highlight Projects
 ### [Gatekeeper (Steam)](https://store.steampowered.com/app/2106670/Gatekeeper/)
 Action roguelike published by [HypeTrain Digital](https://www.hypetraindigital.com/)
-- 🟢 **200k+ sales**, 83% positive reviews
+- 🟢 **200k+ sales**, **$2M+ revenue**, 83% positive reviews
 - 🔧 Built core systems: combat, AI, progression, UI, save/load, input
 - 🌐 Implemented **FishNet networking** for smooth co-op
 - 📊 Used player feedback to guide live updates and balancing
